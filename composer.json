@@ -1,0 +1,22 @@
+{
+    "name": "jawadahmed91/laravel-database-existence-checks",
+    "description": "Use an existence query for active workspace membership",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "laravel/framework": "^13.0",
+        "ext-pdo_sqlite": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.0"
+    },
+    "autoload": {
+        "classmap": [
+            "ActiveMembership.php"
+        ]
+    },
+    "scripts": {
+        "test": "phpunit --bootstrap vendor/autoload.php ActiveMembershipTest.php"
+    }
+}
